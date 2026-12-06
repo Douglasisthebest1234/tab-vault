@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tab Vault: your tabs, sorted for you</title>
+  <meta name="description" content="Tab Vault automatically organizes your open tabs into groups like Work and Entertainment, so you can find what you need. Coming soon.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Tab Vault home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="3" y="7" width="26" height="20" rx="5" fill="currentColor"/>
+          <rect x="6" y="4" width="9" height="6" rx="2" fill="currentColor"/>
+          <rect x="8" y="14" width="16" height="3" rx="1.5" fill="#fff" opacity=".9"/>
+          <rect x="8" y="19.5" width="10" height="3" rx="1.5" fill="#fff" opacity=".6"/>
+        </svg>
+        <span>Tab Vault</span>
+      </a>
+      <span class="pill">Coming soon</span>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1>Too many tabs? Tab Vault sorts them for you.</h1>
+          <p class="lead">It groups your open tabs, like Work and Entertainment, so you can find the one you need.</p>
+          <button class="btn" id="getBtn" type="button" aria-describedby="soonNote">Get Tab Vault now!</button>
+          <p class="soon-note" id="soonNote" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="window">
+            <div class="window-bar"><span></span><span></span><span></span></div>
+            <div class="group g-work">
+              <div class="group-head"><i></i>Work</div>
+              <div class="tab"></div><div class="tab short"></div><div class="tab"></div>
+            </div>
+            <div class="group g-fun">
+              <div class="group-head"><i></i>Entertainment</div>
+              <div class="tab short"></div><div class="tab"></div>
+            </div>
+            <div class="group g-more">
+              <div class="group-head"><i></i>More groups</div>
+              <div class="tab short"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. What it does -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <p class="eyebrow">What it does</p>
+        <h2>Less tab chaos, more finding things</h2>
+        <ul class="features">
+          <li class="card">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="2"/><rect x="13" y="4" width="8" height="7" rx="2"/><rect x="3" y="13" width="8" height="7" rx="2"/><rect x="13" y="13" width="8" height="7" rx="2"/></svg>
+            </span>
+            <p><strong>Automatic groups.</strong> Your tabs get sorted into groups like Work, Entertainment and more, without you dragging anything.</p>
+          </li>
+          <li class="card">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg>
+            </span>
+            <p><strong>Find things fast.</strong> Go straight to the right group instead of squinting at a row of tiny tabs.</p>
+          </li>
+          <li class="card">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            </span>
+            <p><strong>Know what to close.</strong> See which tabs matter and which ones you can safely close.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. How it works -->
+    <section class="section section-tint" id="how">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Three simple steps</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">1</span>
+            <div>
+              <h3>Get Tab Vault</h3>
+              <p>When it launches, get Tab Vault and add it to your browser.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">2</span>
+            <div>
+              <h3>Browse like normal</h3>
+              <p>Open tabs the way you always do. Tab Vault sorts them into groups for you.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">3</span>
+            <div>
+              <h3>Find it, or close it</h3>
+              <p>Open a group to find what you need, and close the tabs you're done with.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Why trust me -->
+    <section class="section" id="founder">
+      <div class="wrap">
+        <p class="eyebrow">Why trust me</p>
+        <h2>Built by someone who had this problem</h2>
+        <div class="founder card">
+          <div class="founder-head">
+            <span class="avatar" aria-hidden="true">DZ</span>
+            <div>
+              <p class="founder-name">Douglas Zhang</p>
+              <p class="founder-meta">Founder, age 11</p>
+            </div>
+          </div>
+          <p>My name is Douglas Zhang. I care about this product because it's something I've struggled with before. Too many tabs open at once made my computer lag an insane amount.</p>
+          <p>I have made other projects in the past, and I'm building this one carefully.</p>
+          <blockquote>I want to create this so I know which tabs are important and which tabs I can close.</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FAQ -->
+    <section class="section section-tint" id="faq">
+      <div class="wrap">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions you might have</h2>
+        <div class="faq">
+          <details>
+            <summary>Can I get Tab Vault right now?</summary>
+            <p>Not yet. Tab Vault is still being built, and it's coming soon.</p>
+          </details>
+          <details>
+            <summary>Will it cost money?</summary>
+            <p>Yes, Tab Vault will be a paid product. The price hasn't been decided yet.</p>
+          </details>
+          <details>
+            <summary>What groups will it sort my tabs into?</summary>
+            <p>Groups like Work and Entertainment, plus other groups, so your tabs end up in sensible places.</p>
+          </details>
+          <details>
+            <summary>Do I have to sort my tabs myself?</summary>
+            <p>No. Tab Vault organizes your tabs into groups automatically. That's the whole point.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="brand brand-footer">Tab Vault</p>
+      <a class="social" href="https://github.com/Douglasisthebest1234" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        <span>GitHub: Douglasisthebest1234</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
